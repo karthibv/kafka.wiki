@@ -13,8 +13,12 @@ Then edit both new files and assign the following changes
 _**config/server-one.properties**_
 
 `# The id of the broker. This must be set to a unique integer for each broker.`
+
 `broker.id=1`
+
 `listeners=PLAINTEXT://:9093`
+
 `log.dirs=/tmp/kafka-logs-1`
+
 
 
