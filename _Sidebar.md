@@ -1,6 +1,6 @@
 [Introduction](https://github.com/karthibv/kafka/wiki/Home)
 
-Basic Setup
+[Basic Setup](https://github.com/karthibv/kafka/wiki/Basic-Setup)
 
 Multi broker setup
 
