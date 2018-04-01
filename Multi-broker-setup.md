@@ -32,7 +32,9 @@ _**config/server-two.properties**_
 
 
 
-Start Multiple Brokers− After all the changes have been made on three servers then open three new terminals to start each broker one by one.
+****Start Multiple Brokers****
+ 
+After all the changes have been made on three servers then open three new terminals to start each broker one by one.
 
 ``Broker1``
 
