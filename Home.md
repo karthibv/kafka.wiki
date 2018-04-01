@@ -75,4 +75,14 @@ Run the producer and then type a few messages into the console to send to the se
 >how messages are sending?
 
 ### 5) Start a consumer
+Kafka also has a command line consumer that will dump out messages to standard output.
+
+
+./bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic helloworld  --from-beginning
+hi kafka
+
+how messages are sending?
+
+If you have each of the above commands running in a different terminal then you should now be able to type messages into the producer terminal and see them appear in the consumer terminal.
+
 
