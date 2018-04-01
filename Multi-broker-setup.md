@@ -20,5 +20,14 @@ _**config/server-one.properties**_
 
 `log.dirs=/tmp/kafka-logs-1`
 
+_**config/server-two.properties**_
+
+`# The id of the broker. This must be set to a unique integer for each broker.`
+
+`broker.id=2`
+
+`listeners=PLAINTEXT://:9094`
+
+`log.dirs=/tmp/kafka-logs-2`
 
 
