@@ -56,4 +56,19 @@ kafka server logs:
 [2018-04-01 10:04:16,021] INFO Replica loaded for partition helloworld-0 with initial high watermark 0 (kafka.cluster.Replica)
 [2018-04-01 10:04:16,023] INFO [Partition helloworld-0 broker=0] helloworld-0 starts at Leader Epoch 0 from offset 0. Previous Leader Epoch was: -1 (kafka.cluster.Partition)
 
+We can now see that topic if we run the list topic command:
+./bin/kafka-topics.sh --list --zookeeper localhost:2181
 
+helloworld
+
+
+4) Send some messages via topic to kafka cluser/server
+
+Kafka comes with a command line client that will take input from a file or from standard input and send it out as messages to the Kafka cluster. By default, each line will be sent as a separate message.
+
+Run the producer and then type a few messages into the console to send to the server.
+
+
+./bin/kafka-console-producer.sh --broker-list localhost:9092 --topic helloworld
+>hi kafka
+>how messages are sending?
