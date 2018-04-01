@@ -12,22 +12,37 @@ Then edit both new files and assign the following changes
 
 _**config/server-one.properties**_
 
-`# The id of the broker. This must be set to a unique integer for each broker.`
+``# The id of the broker. This must be set to a unique integer for each broker.``
 
-`broker.id=1`
+``broker.id=1``
 
-`listeners=PLAINTEXT://:9093`
+``listeners=PLAINTEXT://:9093``
 
-`log.dirs=/tmp/kafka-logs-1`
+``log.dirs=/tmp/kafka-logs-1``
 
 _**config/server-two.properties**_
 
-`# The id of the broker. This must be set to a unique integer for each broker.`
+``# The id of the broker. This must be set to a unique integer for each broker.``
 
-`broker.id=2`
+``broker.id=2``
 
-`listeners=PLAINTEXT://:9094`
+``listeners=PLAINTEXT://:9094``
 
-`log.dirs=/tmp/kafka-logs-2`
+``log.dirs=/tmp/kafka-logs-2``
 
+
+
+Start Multiple Brokers− After all the changes have been made on three servers then open three new terminals to start each broker one by one.
+
+``Broker1``
+
+``bin/kafka-server-start.sh config/server.properties``
+
+``Broker2``
+
+``bin/kafka-server-start.sh config/server-one.properties``
+
+``Broker3``
+
+``bin/kafka-server-start.sh config/server-two.properties``
 
