@@ -6,12 +6,13 @@ Apache Kafka is a distributed publish-subscribe messaging system and a robust qu
 
 Following are a few benefits of Kafka −
 
-``* Reliability − Kafka is distributed, partitioned, replicated and fault tolerance.``
+``* **Reliability** − Kafka is distributed, partitioned, replicated and fault tolerance.``
 
-``* Scalability − Kafka messaging system scales easily without down time..``
+``* **Scalability** − Kafka messaging system scales easily without down time..``
 
-``* Durability − Kafka uses Distributed commit log which means messages persists on disk as fast as possible, hence it is durable..``
+``* **Durability** − Kafka uses Distributed commit log which means messages persists on disk as fast as possible, hence it is durable..``
 
-``* Performance − Kafka has high throughput for both publishing and subscribing messages. It maintains stable performance even many TB of messages are stored.``
+``* **Performance** − Kafka has high throughput for both publishing and subscribing messages. It maintains stable performance even many TB of messages are stored.``
 
 Kafka is very fast and guarantees zero downtime and zero data loss.
+
