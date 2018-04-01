@@ -1,4 +1,4 @@
-Welcome to the kafka wiki!
+Please ensure you have java installed in your system before starting below steps
 
 ### 1) Setup the Kafka
 [Download the kafka](https://www.apache.org/dyn/closer.cgi?path=/kafka/) latest release and un-tar it. 
