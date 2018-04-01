@@ -62,7 +62,7 @@ We can now see that topic if we run the list topic command:
 helloworld
 
 
-4) Send some messages via topic to kafka cluser/server
+### 4) Send some messages via topic to kafka cluser/server
 
 Kafka comes with a command line client that will take input from a file or from standard input and send it out as messages to the Kafka cluster. By default, each line will be sent as a separate message.
 
@@ -71,4 +71,8 @@ Run the producer and then type a few messages into the console to send to the se
 
 ./bin/kafka-console-producer.sh --broker-list localhost:9092 --topic helloworld
 >hi kafka
+
 >how messages are sending?
+
+### 5) Start a consumer
+
